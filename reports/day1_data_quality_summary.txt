@@ -1,0 +1,31 @@
+DAY 1 DATA QUALITY SUMMARY
+==========================
+
+Dataset inventory:
+                     dataset  rows  columns  duplicate_rows  missing_cells
+          01_fund_master.csv    40       15               0              0
+          02_nav_history.csv 46000        3               0              0
+    03_aum_by_fund_house.csv    90        5               0              0
+  04_monthly_sip_inflows.csv    48        6               0             12
+     05_category_inflows.csv   144        3               0              0
+ 06_industry_folio_count.csv    21        6               0              0
+   07_scheme_performance.csv    40       19               0              0
+08_investor_transactions.csv 32778       13               0              0
+   09_portfolio_holdings.csv   322        8               0              0
+    10_benchmark_indices.csv  8050        3               0              0
+
+Fund master unique AMFI codes: 40
+NAV history unique AMFI codes: 40
+Fund master codes absent from NAV history: 0
+NAV codes absent from fund master: 0
+Missing codes: []
+Extra codes: []
+
+Fund master distinct values:
+fund_house (10): Aditya Birla Sun Life MF, Axis Mutual Fund, DSP Mutual Fund, HDFC Mutual Fund, ICICI Prudential MF, Kotak Mahindra MF, Mirae Asset MF, Nippon India MF, SBI Mutual Fund, UTI Mutual Fund
+category (2): Debt, Equity
+sub_category (12): ELSS, Flexi Cap, Gilt, Index, Index/ETF, Large & Mid Cap, Large Cap, Liquid, Mid Cap, Short Duration, Small Cap, Value
+risk_category (5): High, Low, Moderate, Moderately High, Very High
+
+NAV rows with non-positive numeric NAV: 0
+NAV rows with unparseable date: 0
