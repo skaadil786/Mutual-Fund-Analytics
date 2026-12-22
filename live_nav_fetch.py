@@ -1,8 +1,3 @@
-"""
-Fetch historical NAV from mfapi.in for the six schemes specified in Day 1.
-Run from the project root:
-    python live_nav_fetch.py
-"""
 from pathlib import Path
 import time
 import requests
