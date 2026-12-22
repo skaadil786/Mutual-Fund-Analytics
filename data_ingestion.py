@@ -1,8 +1,3 @@
-"""
-Day 1 - Mutual Fund Analytics: CSV ingestion and initial data-quality checks.
-Run from the project root:
-    python data_ingestion.py
-"""
 from pathlib import Path
 import pandas as pd
 
@@ -50,7 +45,6 @@ def main():
                 print(" -", value)
             report_lines.append(f"{col} ({len(values)} unique): {', '.join(values)}")
 
-    # Compare codes as strings to avoid numeric/string dtype mismatches.
     master_codes = set(master["amfi_code"].dropna().astype(str).str.strip())
     nav_codes = set(nav["amfi_code"].dropna().astype(str).str.strip())
     missing_codes = sorted(master_codes - nav_codes)
